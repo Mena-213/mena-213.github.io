@@ -1,0 +1,114 @@
+[
+  {
+    "year": "2026",
+    "title": "Understanding Social Bias in Multimodal Learning Systems: A Taxonomy and Framework",
+    "authors": "Mena Hanna, Rasha Albalawi, Sadam Al-Azani, Maram Kurdi, Nuha Albadi",
+    "venue": "Machine Learning and Knowledge Extraction",
+    "badge": "MAKE",
+    "url": "https://doi.org/10.3390/make8100325"
+  },
+  {
+    "year": "2026",
+    "title": "DxMultiHead at AraSeg Shared Task 2026: Alignment-Safe Sequence Labeling and Weighted Ensembling for Arabic Sentence Segmentation",
+    "authors": "Muhammad Bahaa, Mohamed Khaled, Mena Hany",
+    "venue": "Fourth Arabic Natural Language Processing Conference (ArabicNLP)",
+    "badge": "ArabicNLP",
+    "url": "https://aclanthology.org/2026.arabicnlp-sharedtasks.118/"
+  },
+  {
+    "year": "2025",
+    "title": "NLP_wizard at AraGenEval shared task: Embedding-Based Classification for AI Detection and Authorship Attribution",
+    "authors": "Mena Hany",
+    "venue": "Third Arabic Natural Language Processing Conference (ArabicNLP)",
+    "badge": "ArabicNLP",
+    "url": "https://aclanthology.org/2025.arabicnlp-sharedtasks.6/"
+  },
+  {
+    "year": "2025",
+    "title": "A Novel Approach for Mitigating Class Imbalance in Arabic Text Classification",
+    "authors": "Emad Nabil, Abdelrahman Ezzeldin Nagib, Mena Hany, Safiullah Faizullah, Wael Hassan Gomaa",
+    "venue": "IEEE Access",
+    "badge": "IEEE Access",
+    "url": "https://doi.org/10.1109/ACCESS.2025.3604427"
+  },
+  {
+    "year": "2025",
+    "title": "Advancing Automated Deception Detection: A Multimodal Approach to Feature Extraction and Analysis",
+    "authors": "Mohamed Bahaa, Mena Hany, Ehab E. Zakaria",
+    "venue": "Intelligent Systems, Blockchain, and Communication Technologies, Springer",
+    "badge": "Springer",
+    "url": "https://doi.org/10.1007/978-3-031-82377-0_58"
+  },
+  {
+    "year": "2025",
+    "title": "Assessing the Effects of Climate Change on Agricultural Productivity",
+    "authors": "Momen Hesham, Mohamed Essam, Mena Hany, Ehab E. Zakaria",
+    "venue": "Intelligent Systems, Blockchain, and Communication Technologies, Springer",
+    "badge": "Springer",
+    "url": "https://doi.org/10.1007/978-3-031-82377-0_54"
+  },
+  {
+    "year": "2024",
+    "title": "Evaluating Predictive Models in Cybersecurity: A Comparative Analysis of Machine and Deep Learning Techniques for Threat Detection",
+    "authors": "Momen Hesham, Mohamed Essam, Mohamed Bahaa, Ahmed Mohamed, Mohamed Gomaa, Mena Hany, Wael Elsersy",
+    "venue": "Intelligent Methods, Systems, and Applications (IMSA)",
+    "badge": "IMSA",
+    "url": "https://doi.org/10.1109/IMSA61967.2024.10652833"
+  },
+  {
+    "year": "2024",
+    "title": "Comparative Study of Microscopic Fungii Classification Using Transfer Learning Models",
+    "authors": "Habiba Mohamed, Abdelrahman Ezzeldin Nagib, Mena Hany",
+    "venue": "Intelligent Methods, Systems, and Applications (IMSA)",
+    "badge": "IMSA",
+    "url": "https://doi.org/10.1109/IMSA61967.2024.10652826"
+  },
+  {
+    "year": "2024",
+    "title": "A Machine Learning Approach to SQL Injection Detection in Web Applications",
+    "authors": "Youssef Seada, Ahmed Mohamed, Mena Hany, Hesham Mansour, Wael Elsersy",
+    "venue": "Intelligent Methods, Systems, and Applications (IMSA)",
+    "badge": "IMSA",
+    "url": "https://doi.org/10.1109/IMSA61967.2024.10652763"
+  },
+  {
+    "year": "2024",
+    "title": "ADHD Behavior Monitoring Using Deep-Learning Models",
+    "authors": "Habiba Elkashef, Mena Hany, Mariam Hassabelnaby, Ayman Atia",
+    "venue": "Intelligent Methods, Systems, and Applications (IMSA)",
+    "badge": "IMSA",
+    "url": "https://doi.org/10.1109/IMSA61967.2024.10652780"
+  },
+  {
+    "year": "2023",
+    "title": "Empowering Topic Classification Accuracy by Integrating Transformer-Based with Machine Learning and Deep Learning Techniques",
+    "authors": "Rana Reda Waly, Mosatafa Mohamed Saeed, Mena Hany, Abdelrahman Ezzeldin Nagib, Wael H. Gomaa",
+    "venue": "Intelligent Methods, Systems, and Applications (IMSA)",
+    "badge": "IMSA",
+    "url": "https://doi.org/10.1109/IMSA58542.2023.10217434"
+  },
+  {
+    "year": "2023",
+    "title": "Enhancing Textual Relatedness Assessment with Combined Transformers-Embedding Similarity Techniques and Machine Learning Regressors",
+    "authors": "Mena Hany, Mostafa Mohamed Saeed, Rana Reda Waly, Abdelrahman Ezzeldin Nagib, Wael H. Gomaa",
+    "venue": "Intelligent Methods, Systems, and Applications (IMSA)",
+    "badge": "IMSA",
+    "url": "https://doi.org/10.1109/IMSA58542.2023.10217726"
+  },
+  {
+    "year": "2023",
+    "title": "Improving Credibility Detection with Combined Transformers-Based with Machine Learning and Deep Learning Techniques",
+    "authors": "Mostafa Saeed, Rana Reda Waly, Mena Hany, Abdelrahman Ezzeldin Nagib, Wael H. Gomaa",
+    "venue": "5th Novel Intelligent and Leading Emerging Sciences Conference (NILES)",
+    "badge": "NILES",
+    "url": "https://doi.org/10.1109/NILES59815.2023.10296792"
+  },
+  {
+    "year": "2022",
+    "title": "A Hybrid Approach to Paraphrase Detection Based on Text Similarities and Machine Learning Classifiers",
+    "authors": "Mena Hany, Wael H. Gomaa",
+    "venue": "2nd International Mobile, Intelligent, and Ubiquitous Computing Conference (MIUCC)",
+    "badge": "MIUCC",
+    "url": "https://doi.org/10.1109/MIUCC55081.2022.9781678"
+  }
+]
