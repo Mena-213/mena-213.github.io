@@ -13,10 +13,10 @@ html[data-theme="dark"] {
   --highlight: #f2ae7e;
 }
 body { overflow-x: clip; }
-body .container[role="main"] { margin-top: 0 !important; }
 #navbar .nav-link { font-size: 1rem; font-weight: 500; }
 #navbar .navbar-brand.social a { color: var(--global-theme-color); margin-right: .45rem; }
 .academic {
+  margin-top: -3rem; /* Offset the default al-folio layout's mt-5 above the banner. */
   color: var(--global-text-color);
   font: 400 1.08rem/1.75 "Roboto", Arial, sans-serif;
   padding-bottom: 3rem;
@@ -51,7 +51,7 @@ body .container[role="main"] { margin-top: 0 !important; }
 .academic h2 { color: var(--global-theme-color); font-size: 2rem; margin: 2rem 0 1rem; }
 .academic article > h2 { border-top: 1px solid var(--rule); padding-top: 1.6rem; }
 .academic article h2:first-child { margin-top: 0; padding-top: 0; border: 0; }
-.academic p { margin-bottom: 1rem; }
+.academic article p { margin-bottom: 1rem; }
 .academic a { color: var(--global-theme-color); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .academic a:hover, .academic a:focus { color: var(--global-hover-color); }
 .intro { display: grid; grid-template-columns: 1fr 154px; gap: 3rem; }
@@ -72,7 +72,8 @@ body .container[role="main"] { margin-top: 0 !important; }
 @media (max-width: 650px) {
   .academic { font-size: 1rem; line-height: 1.65; padding-inline: .4rem; }
   .intro { display: flex; flex-direction: column-reverse; gap: 1.5rem; }
-  .portrait { width: 115px; align-self: center; margin: 0; }
+  .intro > p { margin: 0; }
+  .portrait { width: 115px; margin: 0 auto; }
   .intro h2 { text-align: center; font-size: 2rem; }
   .home article li { padding-left: 3.5rem; }
   .masthead p { font-size: 1rem; }
