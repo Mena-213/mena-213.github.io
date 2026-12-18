@@ -1,30 +1,40 @@
 ---
-layout: about
+layout: academic
 title: About
 permalink: /
-subtitle: AI engineer and NLP researcher · Dammam, Saudi Arabia
-social: false
-selected_papers: false
-announcements:
-  enabled: false
-latest_posts:
-  enabled: false
+subtitle: AI engineer &amp; NLP researcher
 ---
 
-I study how language models handle Arabic and how vision-language models interpret cultural context. I’m a computer science master’s candidate at King Fahd University of Petroleum & Minerals (KFUPM) and a teaching assistant at Modern Sciences and Arts University (MSA).
+<div class="intro" markdown="1">
+<div markdown="1">
 
-[Google Scholar](https://scholar.google.com/citations?user=X4pCZL0AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/mena-hany-930013202/) · [GitHub](https://github.com/Mena-213)
+## Hi, I’m Mena!
+
+I’m a master’s student in computer science at [King Fahd University of Petroleum & Minerals](https://www.kfupm.edu.sa/) and a teaching assistant at [MSA University](https://msa.edu.eg/). I’m based in Dammam, Saudi Arabia.
+
+My research brings together **Arabic natural language processing** and **multimodal learning**. I’m interested in how models recognize writing styles, where they struggle with Arabic, and what they assume about the people and places in an image.
+
+At MSA, I teach programming, security and operations research. I’ve also supervised graduation projects in computer science.
+
+[Google Scholar](https://scholar.google.com/citations?user=X4pCZL0AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/mena-hany-930013202/) · [GitHub](https://github.com/Mena-213) · [My CV](/cv/)
+
+</div>
+<img class="portrait" src="/assets/img/mena-hany.jpg" alt="Mena Hany" width="154" height="171">
+</div>
 
 ## Current research
 
-How can we detect cultural bias in a model’s responses to images and text, and what can we do to reduce it? My master’s thesis investigates these questions across **six vision-language models and three datasets**.
+<div class="question" markdown="1">
+How does cultural context shape what a model sees in an image?
+</div>
 
-My work on Arabic NLP covers sentence segmentation, authorship attribution, AI-generated text detection and classification with imbalanced data.
+For my master’s thesis, I’m studying how to detect and reduce cultural bias across **six vision-language models and three datasets**. My [paper on social bias](https://doi.org/10.3390/make8100325) maps out the kinds of bias that can arise when models learn from images and language together.
 
-## Selected papers
+## Research highlights
 
-- [Understanding Social Bias in Multimodal Learning Systems: A Taxonomy and Framework](https://doi.org/10.3390/make8100325) · Machine Learning and Knowledge Extraction, 2026
-- [DxMultiHead at AraSeg: Arabic Sentence Segmentation](https://aclanthology.org/2026.arabicnlp-sharedtasks.118/) · ArabicNLP, 2026
-- [NLP_wizard at AraGenEval: AI Detection and Authorship Attribution](https://aclanthology.org/2025.arabicnlp-sharedtasks.6/) · ArabicNLP, 2025
+- **2026** [Understanding Social Bias in Multimodal Learning Systems](https://doi.org/10.3390/make8100325) appeared in *Machine Learning and Knowledge Extraction*. I’m the first author, listed as Mena Hanna.
+- **2026** Our [DxMultiHead paper](https://aclanthology.org/2026.arabicnlp-sharedtasks.118/) describes how we combined models to identify sentence boundaries in Arabic for the AraSeg shared task.
+- **2025** I developed [NLP_wizard](https://aclanthology.org/2025.arabicnlp-sharedtasks.6/) to identify AI-generated Arabic text and distinguish between authors using multilingual embeddings.
+- **2025** We studied how to handle [uneven class distributions in Arabic text classification](https://doi.org/10.1109/ACCESS.2025.3604427) in *IEEE Access*.
 
-[All publications](/publications/) · [Experience and education](/cv/)
+[Browse all publications →](/publications/)

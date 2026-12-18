@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/academic.css' | relative_url }}">
+<div class="academic{% if page.url == '/' %} home{% endif %}">
+  <header class="masthead">
+    <h1>{% if page.url == '/' %}Mena Hany{% else %}{{ page.title }}{% endif %}</h1>
+    {% if page.subtitle %}<p>{{ page.subtitle }}</p>{% endif %}
+  </header>
+  <article>{{ content }}</article>
+</div>

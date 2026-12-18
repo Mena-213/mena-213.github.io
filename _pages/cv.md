@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: academic
 title: CV
 permalink: /cv/
 nav: true

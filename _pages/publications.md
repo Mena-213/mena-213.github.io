@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: academic
 title: Publications
 permalink: /publications/
 nav: true
