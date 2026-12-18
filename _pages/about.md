@@ -10,7 +10,7 @@ subtitle: AI engineer &amp; NLP researcher
 
 ## Hi, I’m Mena!
 
-I’m a master’s student in computer science at [King Fahd University of Petroleum & Minerals](https://www.kfupm.edu.sa/) and a teaching assistant at [MSA University](https://msa.edu.eg/). I’m based in Dammam, Saudi Arabia.
+I’m a master’s student in computer science at [King Fahd University of Petroleum & Minerals](https://www.kfupm.edu.sa/) and a teaching assistant at [MSA University](https://msa.edu.eg/). I’m based in Cairo, Egypt.
 
 My research brings together **Arabic natural language processing** and **multimodal learning**. I’m interested in how models recognize writing styles, where they struggle with Arabic, and what they assume about the people and places in an image.
 
