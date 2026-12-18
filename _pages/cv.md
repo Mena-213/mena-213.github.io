@@ -20,7 +20,7 @@ Dual bachelor’s degree program in Computer Science.
 I teach tutorials in programming, information security, cybersecurity and operations research. I have supervised graduation projects and mentored students in machine learning, data analysis and software development.
 
 **Academic Researcher, Islamic University of Madinah** · July 2022 – December 2025  
-I worked on transfer learning and NLP and co-authored a [paper on class imbalance in Arabic text classification](https://doi.org/10.1109/ACCESS.2025.3604427).
+Research on transfer learning, natural language processing and [class imbalance in Arabic text classification](https://doi.org/10.1109/ACCESS.2025.3604427).
 
 ## Industry experience
 
