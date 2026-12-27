@@ -54,7 +54,7 @@ body { overflow-x: clip; }
 .academic article p { margin-bottom: 1rem; }
 .academic a { color: var(--global-theme-color); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .academic a:hover, .academic a:focus { color: var(--global-hover-color); }
-.intro { display: grid; grid-template-columns: 1fr 185px; gap: 3rem; }
+.intro { display: grid; grid-template-columns: 1fr 240px; gap: 3rem; }
 .intro h2 { font-size: 2.45rem; }
 .portrait {
   display: block;
@@ -128,7 +128,7 @@ body { overflow-x: clip; }
   .academic { font-size: 1rem; line-height: 1.65; padding-inline: .4rem; }
   .intro { display: flex; flex-direction: column-reverse; gap: 1.5rem; }
   .intro > p { margin: 0; }
-  .portrait { width: 138px; margin: 0 auto; }
+  .portrait { width: 180px; margin: 0 auto; }
   .intro h2 { text-align: center; font-size: 2rem; }
   .home article li { padding-left: 3.5rem; }
   .masthead p { font-size: 1rem; }
