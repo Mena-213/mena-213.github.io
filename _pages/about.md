@@ -10,7 +10,7 @@ subtitle: AI engineer &amp; NLP researcher
 
 ## Hi, I’m Mena!
 
-I’m a master’s student in computer science at [King Fahd University of Petroleum & Minerals](https://www.kfupm.edu.sa/) and a teaching assistant at [MSA University](https://msa.edu.eg/). I’m based in Cairo, Egypt.
+I’m an AI engineer, NLP researcher and teaching assistant at [MSA University](https://msa.edu.eg/), based in Cairo, Egypt. I earned my M.Sc. in Computer Science from [King Fahd University of Petroleum & Minerals](https://www.kfupm.edu.sa/) in December 2026.
 
 My research brings together **Arabic natural language processing** and **multimodal learning**. I’m interested in how models recognize writing styles, where they struggle with Arabic, and what they assume about the people and places in an image.
 
@@ -20,13 +20,13 @@ My research brings together **Arabic natural language processing** and **multimo
 <img class="portrait" src="/assets/img/mena-hany.jpg" alt="Mena Hany" width="154" height="171">
 </div>
 
-## Current research
+## Master’s research
 
 <div class="question" markdown="1">
-How does cultural context shape what a model sees in an image?
+How well can models answer questions about images when the answer depends on knowledge of Arabic culture?
 </div>
 
-My master’s thesis explores how to detect and reduce cultural bias across **six vision-language models and three datasets**.
+I explored this question in my thesis, *Contrastive In-Context Learning and Preference Alignment for Arabic Cultural VQA*.
 
 ## Research highlights
 
