@@ -28,6 +28,14 @@ How well can models answer questions about images when the answer depends on kno
 
 I explored this question in my thesis, *Contrastive In-Context Learning and Preference Alignment for Arabic Cultural VQA*.
 
+## Engineering projects
+
+**[Arabic Search Lab](https://github.com/Mena-213/arabic-search-lab)** combines BM25 with multilingual embeddings. Across 921 Arabic TyDi QA questions, hybrid search ranked the annotated passage first 85.45% of the time, compared with 76.44% for normalized BM25. [Compare search results](/comparison.html).
+
+**[AI text detection](https://github.com/Mena-213/ai-text-pooling)** compares two ways to pool MiniLM embeddings. On HC3 Finance, averaging words caught 23 more AI answers than CLS pooling but incorrectly flagged 10 more human answers.
+
+**[Speech Error Audit](https://github.com/Mena-213/speech-error-audit)** identifies recordings where transcription got worse after a model change. The example compares two Whisper models on 73 clips from one LibriSpeech speaker.
+
 ## Research highlights
 
 - **2026** [Understanding Social Bias in Multimodal Learning Systems: A Taxonomy and Framework](https://doi.org/10.3390/make8100325) · *Machine Learning and Knowledge Extraction*

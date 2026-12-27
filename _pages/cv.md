@@ -27,8 +27,14 @@ Research on transfer learning, natural language processing and [class imbalance 
 **AI Engineer, Borne** · February 2024 – January 2026  
 I tested Whisper and Gemini voice models in Python for a language-learning application. I compared their outputs through subjective evaluation in English, French and Spanish.
 
+## Selected software
+
+- [Arabic Search Lab](https://github.com/Mena-213/arabic-search-lab) · Arabic retrieval with FastAPI, BM25 and Qdrant. [Compare results](/comparison.html).
+- [AI text detection](https://github.com/Mena-213/ai-text-pooling) · MiniLM pooling analysis on HC3 Finance, with 783 held-out question pairs.
+- [Speech Error Audit](https://github.com/Mena-213/speech-error-audit) · Word error rates by language and regression reports for individual recordings.
+
 ## Technical skills
 
-Python, SQL, Git, PyTorch, transformers, low-rank adaptation (LoRA), fine-tuning and model evaluation.
+Python, SQL, Git, PyTorch, transformers, low-rank adaptation (LoRA), fine-tuning, ONNX Runtime, FastAPI, Qdrant and GitHub Actions.
 
 [Publication list](/publications/) · [Contact me on LinkedIn](https://www.linkedin.com/in/mena-hany-930013202/)
