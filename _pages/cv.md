@@ -27,9 +27,6 @@ Research on transfer learning, natural language processing and [class imbalance 
 **AI Engineer, Borne** · February 2024 – January 2026  
 I tested Whisper and Gemini voice models in Python for a language-learning application. I compared their outputs through subjective evaluation in English, French and Spanish.
 
-**Data Scientist, BuduCloud** · May 2023 – January 2024<br>
-I analyzed datasets, built predictive models and worked with engineers to integrate machine learning models into production systems.
-
 ## Technical skills
 
 Python, SQL, Git, PyTorch, transformers, low-rank adaptation (LoRA), fine-tuning and model evaluation.

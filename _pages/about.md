@@ -17,7 +17,7 @@ My research brings together **Arabic natural language processing** and **multimo
 [Google Scholar](https://scholar.google.com/citations?user=X4pCZL0AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/mena-hany-930013202/) · [GitHub](https://github.com/Mena-213) · [My CV](/cv/)
 
 </div>
-<img class="portrait" src="/assets/img/mena-hany.jpg" alt="Mena Hany" width="154" height="171">
+<img class="portrait" src="/assets/img/mena-hany.jpg?v=2" alt="Mena Hany" width="360" height="400">
 </div>
 
 ## Master’s research
